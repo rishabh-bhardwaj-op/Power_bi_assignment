@@ -1,0 +1,11 @@
+OrderID,OrderDate,Year,Month,CustomerID,CustomerName,ProductID,ProductName,Category,Quantity,SellingPrice,SalesAmount,CostPrice,Profit,OrderStatus
+ORD001,2024-01-05,2024,January,C001,Rahul Sharma,P001,Laptop,Electronics,2,50000,100000,42000,16000,Completed
+ORD002,2024-01-12,2024,January,C002,Anita Verma,P002,Mobile Phone,Electronics,3,20000,60000,16000,12000,Completed
+ORD003,2024-02-03,2024,February,C003,Amit Patel,P003,Office Chair,Furniture,4,8000,32000,6000,8000,Completed
+ORD004,2024-02-15,2024,February,C001,Rahul Sharma,P002,Mobile Phone,Electronics,1,20000,20000,16000,4000,Cancelled
+ORD005,2024-03-01,2024,March,C004,Neha Singh,P004,Desk,Furniture,2,15000,30000,11000,8000,Completed
+ORD006,2024-03-18,2024,March,C002,Anita Verma,P001,Laptop,Electronics,1,50000,50000,42000,8000,Completed
+ORD007,2023-11-22,2023,November,C005,Vikram Rao,P005,Printer,Electronics,2,12000,24000,9000,6000,Completed
+ORD008,2023-12-10,2023,December,C003,Amit Patel,P003,Office Chair,Furniture,3,8000,24000,6000,6000,Completed
+ORD009,2023-12-28,2023,December,C004,Neha Singh,P002,Mobile Phone,Electronics,2,20000,40000,16000,8000,Completed
+ORD010,2024-04-05,2024,April,C005,Vikram Rao,P004,Desk,Furniture,1,15000,15000,11000,4000,Completed
